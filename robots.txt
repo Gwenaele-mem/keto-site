@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://keto-assistant.eu/sitemap.xml
+Sitemap: https://keto-assistant.eu/sitemap.txt
